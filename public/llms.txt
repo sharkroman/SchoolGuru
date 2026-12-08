@@ -1,0 +1,41 @@
+# SchoolGuru
+
+> Australian school fees, international student information, admissions and nearby house prices. Research compilation from school websites, state education departments, ACARA My School and property data publishers. Not an official ranking. Data checked 2026-10-27.
+
+## Guides
+- [Most expensive private schools in Australia (2026)](https://schoolguru.com.au/lists/most-expensive-private-schools-australia/)
+- [Private school fees in Sydney (2026)](https://schoolguru.com.au/lists/private-school-fees-sydney/)
+- [New South Wales schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-nsw/)
+- [Private school fees in Melbourne (2026)](https://schoolguru.com.au/lists/private-school-fees-melbourne/)
+- [Victoria schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-vic/)
+- [Private school fees in Brisbane (2026)](https://schoolguru.com.au/lists/private-school-fees-brisbane/)
+- [Queensland schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-qld/)
+- [Private school fees in Perth (2026)](https://schoolguru.com.au/lists/private-school-fees-perth/)
+- [Western Australia schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-wa/)
+- [Private school fees in Adelaide (2026)](https://schoolguru.com.au/lists/private-school-fees-adelaide/)
+- [South Australia schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-sa/)
+- [Private school fees in Canberra (2026)](https://schoolguru.com.au/lists/private-school-fees-canberra/)
+- [Australian Capital Territory schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-act/)
+- [Private school fees in Hobart (2026)](https://schoolguru.com.au/lists/private-school-fees-hobart/)
+- [Tasmania schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-tas/)
+- [Private school fees in Darwin (2026)](https://schoolguru.com.au/lists/private-school-fees-darwin/)
+- [Northern Territory schools that accept international students](https://schoolguru.com.au/lists/international-student-schools-nt/)
+- [International student school fees in Australia](https://schoolguru.com.au/lists/international-student-school-fees-australia/)
+- [Girls schools in Australia](https://schoolguru.com.au/lists/girls-schools-australia/)
+- [Boys schools in Australia](https://schoolguru.com.au/lists/boys-schools-australia/)
+- [Selective entry schools in Australia](https://schoolguru.com.au/lists/selective-entry-schools-australia/)
+- [Boarding schools in Australia](https://schoolguru.com.au/lists/boarding-schools-australia/)
+- [IB schools in Australia](https://schoolguru.com.au/lists/ib-schools-australia/)
+
+## States
+- [New South Wales](https://schoolguru.com.au/states/nsw/)
+- [Victoria](https://schoolguru.com.au/states/vic/)
+- [Queensland](https://schoolguru.com.au/states/qld/)
+- [Western Australia](https://schoolguru.com.au/states/wa/)
+- [South Australia](https://schoolguru.com.au/states/sa/)
+- [Australian Capital Territory](https://schoolguru.com.au/states/act/)
+- [Tasmania](https://schoolguru.com.au/states/tas/)
+- [Northern Territory](https://schoolguru.com.au/states/nt/)
+
+## School profiles
+- [All 160 school profiles](https://schoolguru.com.au/schools/)
