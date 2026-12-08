@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
+
+Sitemap: https://schoolguru.com.au/sitemap.xml
