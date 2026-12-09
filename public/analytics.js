@@ -1,6 +1,6 @@
 /* SchoolGuru analytics. Fill in IDs to switch each tool on; empty = off. */
 (function () {
-  var GA4_ID = '';      // Google Analytics 4 Measurement ID, e.g. 'G-ABC123XYZ'
+  var GA4_ID = 'G-8N7BHLQ3XG';      // Google Analytics 4 Measurement ID, e.g. 'G-ABC123XYZ'
   var CLARITY_ID = '';  // Microsoft Clarity project ID, e.g. 'abcd1234ef'
 
   function load(src) {
