@@ -1,0 +1,734 @@
+[
+ {
+  "id": "WA-N02",
+  "basic_id": "WA-A49066",
+  "checked": "2026-12-22",
+  "name": "St Stephen's School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.ststephens.wa.edu.au/wp-content/uploads/2026/11/SSS-Fee-Schedule-2027.pdf",
+   "y7": 10585,
+   "y10": 12851,
+   "y12": 13135,
+   "levies": 2443,
+   "app": 100,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7 10,585, Y8-9 12,450, Y10 12,851, Y11-12 13,135. Plus capital levy 1,006 and resource fee (Y7 885, Y10 1,342, Y12 1,437); totals Y7 12,476, Y12 15,578. Registration 100 per child; acceptance bond 900 refunded to fees."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.ststephens.wa.edu.au/wp-content/uploads/2026/11/SSS-Fee-Schedule-2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N03",
+  "basic_id": "WA-A49076",
+  "checked": "2026-12-22",
+  "name": "St Mark's Anglican Community School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://media.digistormhosting.com.au/smacs-au-wa-64-website-2021/content/2027-Fees-Final.pdf",
+   "y7": 11732,
+   "y10": 12686,
+   "y12": 12686,
+   "levies": 698,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y6-8 11,732, Y9-12 12,686 (up from 11,120 and 12,025 in 2026). Year Group Levy Y7 1,890, Y10 1,417, Y12 698 (covers resources, technology, camps and excursions)."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://media.digistormhosting.com.au/smacs-au-wa-64-website-2021/content/2027-Fees-Final.pdf"
+  ]
+ },
+ {
+  "id": "WA-N04",
+  "basic_id": "WA-A48971",
+  "checked": "2026-12-22",
+  "name": "Newman College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.newman.wa.edu.au/wp-content/uploads/2027-Fees-6.pdf",
+   "y7": 10313,
+   "y10": 10313,
+   "y12": 11803,
+   "levies": 1166,
+   "app": null,
+   "enrol": 1500,
+   "boarding": null,
+   "note": "2027 tuition Y7-10 10,313, Y11-12 11,803. Resource levy Y7-12 1,166. Capital levy 1,940 per family. Non-refundable acceptance fee 1,500 for secondary students (750 primary)."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.newman.wa.edu.au/wp-content/uploads/2027-Fees-6.pdf"
+  ]
+ },
+ {
+  "id": "WA-N05",
+  "basic_id": "WA-A49096",
+  "checked": "2026-12-22",
+  "name": "John Septimus Roe Anglican Community School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://cdn.prod.website-files.com/6994fbce57a6e285df8340ed/6ab60d4a3ef3d9be279aab68_JSRACS%202027%20Schedule%20of%20Fees%20-%20Final.pdf",
+   "y7": 9180,
+   "y10": 9640,
+   "y12": 9640,
+   "levies": null,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-9 9,180, Y10-12 9,640. Capital levy 360 per family (570 for two or more children); P&F levy 95 per family."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://cdn.prod.website-files.com/6994fbce57a6e285df8340ed/6ab60d4a3ef3d9be279aab68_JSRACS%202027%20Schedule%20of%20Fees%20-%20Final.pdf"
+  ]
+ },
+ {
+  "id": "WA-N06",
+  "basic_id": "WA-A49030",
+  "checked": "2026-12-22",
+  "name": "Hale School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": true,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.hale.wa.edu.au/wp-content/uploads/2026/12/Fees-and-charges-local-2027_print-2.pdf",
+   "y7": 36690,
+   "y10": 36840,
+   "y12": 36840,
+   "levies": 1290,
+   "app": 250,
+   "enrol": 9800,
+   "boarding": 33930,
+   "note": "2027 annual tuition Y7-8 36,690, Y9-12 36,840; boarding 33,930 in addition. IT levy Y7-9 1,190, Y10-12 1,290. Application 250; endowment fee on offer 9,800 first child (7,350 second; 7,350 for boys entering Year 10, 2,450 Year 11, none Year 12). P&F 100 per family."
+  },
+  "intl_accepts": "yes",
+  "intl_note": "Publishes a separate 2027 fees and charges schedule for international students.",
+  "sources": [
+   "https://www.hale.wa.edu.au/wp-content/uploads/2026/12/Fees-and-charges-local-2027_print-2.pdf"
+  ]
+ },
+ {
+  "id": "WA-N07",
+  "basic_id": "WA-A50602",
+  "checked": "2026-12-22",
+  "name": "Mother Teresa Catholic College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://static1.squarespace.com/static/5ed7226e6cd7d9667d41555e/t/6b0cefb0d1776b7a4306528f/1796009904511/Fee+Schedule+2027+%283%29.pdf",
+   "y7": 4395,
+   "y10": 4395,
+   "y12": 4395,
+   "levies": 2398,
+   "app": 55,
+   "enrol": 750,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 4,395. Levies (amenities, co-curricular, subject, ICT, resources, building, P&F) bring totals to 6,966 (Y7) and 6,793 (Y12); outdoor education levy 225 in Y9-12, electives levy 183 in Y7-10. Application 55; enrolment fee 750 for Years 7-12."
+  },
+  "intl_accepts": "yes",
+  "intl_note": "Publishes a 2027 fee schedule for international students.",
+  "sources": [
+   "https://static1.squarespace.com/static/5ed7226e6cd7d9667d41555e/t/6b0cefb0d1776b7a4306528f/1796009904511/Fee+Schedule+2027+%283%29.pdf",
+   "https://static1.squarespace.com/static/5ed7226e6cd7d9667d41555e/t/6b0cf406842ab15eda6491c4/1796011014393/International+Fee+Schedule+2027.pdf"
+  ],
+  "intl": {
+   "year": 2027,
+   "src": "https://static1.squarespace.com/static/5ed7226e6cd7d9667d41555e/t/6b0cf406842ab15eda6491c4/1796011014393/International+Fee+Schedule+2027.pdf",
+   "y7_9": 15726,
+   "y10_12": 15726,
+   "app": 55,
+   "enrol": 750,
+   "note": "2027 international tuition 15,726 for Years 7-12, plus the same levies as local students (subtotal 18,297 Y7, 18,124 Y12)."
+  }
+ },
+ {
+  "id": "WA-N08",
+  "basic_id": "WA-A49027",
+  "checked": "2026-12-22",
+  "name": "St Mary's Anglican Girls' School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": true,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.stmarys.wa.edu.au/wp-content/uploads/2026/12/St-Marys_2027-Fees-and-business-conditions-FINAL.pdf",
+   "y7": 33040,
+   "y10": 33040,
+   "y12": 34780,
+   "levies": null,
+   "app": 150,
+   "enrol": 8260,
+   "boarding": 33960,
+   "note": "2027 tuition Y7-10 33,040, Y11-12 34,780 (Year 12 billed in three instalments). Boarding 33,960 in addition. Application 150; endowment fee 8,260 on acceptance (25% of Year 7 tuition; 15% for second sibling). Elective course charges extra."
+  },
+  "intl_accepts": "yes",
+  "intl_note": "Publishes 2027 overseas student fees and business conditions.",
+  "sources": [
+   "https://www.stmarys.wa.edu.au/wp-content/uploads/2026/12/St-Marys_2027-Fees-and-business-conditions-FINAL.pdf",
+   "https://www.stmarys.wa.edu.au/wp-content/uploads/2026/12/St-Marys_2027-Overseas-fees-and-business-conditions_V3-FINAL-KH-1.pdf"
+  ],
+  "intl": {
+   "year": 2027,
+   "src": "https://www.stmarys.wa.edu.au/wp-content/uploads/2026/12/St-Marys_2027-Overseas-fees-and-business-conditions_V3-FINAL-KH-1.pdf",
+   "y7_9": 49530,
+   "y10_12": 49530,
+   "app": 150,
+   "enrol": 8260,
+   "note": "2027 overseas student tuition 49,530, payable in two equal instalments. Application 150; endowment fee 8,260."
+  }
+ },
+ {
+  "id": "WA-N09",
+  "basic_id": "WA-A49118",
+  "checked": "2026-12-22",
+  "name": "Peter Moyes Anglican Community School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://media.digistormhosting.com.au/petermoyes/Fees-and-Charges-Schedule/2027-Fees-and-Charges-Schedule-current-families.pdf",
+   "y7": 7772,
+   "y10": 8564,
+   "y12": 8564,
+   "levies": 905,
+   "app": 100,
+   "enrol": 750,
+   "boarding": null,
+   "note": "2027 tuition Y7-9 7,772 + resource fee 890; Y10-12 8,564 + 905. Application 100; enrolment fee 750 first child (300 second, 200 third). P&F and alumni levy 35 per family."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://media.digistormhosting.com.au/petermoyes/Fees-and-Charges-Schedule/2027-Fees-and-Charges-Schedule-current-families.pdf"
+  ]
+ },
+ {
+  "id": "WA-N10",
+  "basic_id": "WA-A49137",
+  "checked": "2026-12-22",
+  "name": "Mandurah Baptist College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.mbc.wa.edu.au/wp-content/uploads/2023/12/Fees-and-Charges-Book-2027-1.pdf",
+   "y7": 8495,
+   "y10": 8495,
+   "y12": 8495,
+   "levies": null,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 8,495 (PP-6 5,495); the annual device levy of 205 is included in tuition. Subject and resource levies charged separately."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.mbc.wa.edu.au/wp-content/uploads/2023/12/Fees-and-Charges-Book-2027-1.pdf"
+  ]
+ },
+ {
+  "id": "WA-N11",
+  "basic_id": "WA-A49068",
+  "checked": "2026-12-22",
+  "name": "Kingsway Christian College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://kccfilehosting.blob.core.windows.net/finance/Fees%20and%20Levies.pdf",
+   "y7": 11671,
+   "y10": 11836,
+   "y12": 11836,
+   "levies": null,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-9 11,671, Y10-12 11,836, billed 20 January 2027. Association/administration fee 195; volunteer hours levy 250 (credited back for 10 hours of volunteering). Camps billed separately."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://kccfilehosting.blob.core.windows.net/finance/Fees%20and%20Levies.pdf"
+  ]
+ },
+ {
+  "id": "WA-N12",
+  "basic_id": "WA-A49075",
+  "checked": "2026-12-22",
+  "name": "South Coast Baptist College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.scbc.wa.edu.au/wp-content/uploads/2026/12/Fee-Information-Brochure-2027-FV.pdf",
+   "y7": 6500,
+   "y10": 7900,
+   "y12": 7900,
+   "levies": 865,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7 6,500, Y8-9 7,400, Y10-12 7,900. Year levy 690 (Y7-12) plus camp/activity day charge (Y7 210, Y10 160, Y12 175). Building levy 285 per family."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.scbc.wa.edu.au/wp-content/uploads/2026/12/Fee-Information-Brochure-2027-FV.pdf"
+  ]
+ },
+ {
+  "id": "WA-N13",
+  "basic_id": "WA-A48863",
+  "checked": "2026-12-22",
+  "name": "Santa Maria College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": true,
+  "dom": {
+   "year": 2027,
+   "src": "https://santamaria.wa.edu.au/wp-content/uploads/2026/12/2027-Fees-Charges-vs2.pdf",
+   "y7": 16523,
+   "y10": 17170,
+   "y12": 17170,
+   "levies": 1525,
+   "app": 150,
+   "enrol": 2000,
+   "boarding": 32869,
+   "note": "2027 tuition Y7-9 16,523, Y10-12 17,170. Digital learning levy 850; curriculum and resource fee varies by year (Y12 615); parent council levy 60 per family; compulsory facilities and grounds levy 1,950 per family. Boarding 32,869. Application 150; confirming fee 2,000."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://santamaria.wa.edu.au/wp-content/uploads/2026/12/2027-Fees-Charges-vs2.pdf"
+  ]
+ },
+ {
+  "id": "WA-N14",
+  "basic_id": "WA-A40814",
+  "checked": "2026-12-22",
+  "name": "Holy Cross College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.holycross.wa.edu.au/wp-content/uploads/2026/12/2027-Fee-Schedule.pdf",
+   "y7": 4654,
+   "y10": 4654,
+   "y12": 4654,
+   "levies": 1723,
+   "app": 55,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 4,654. Plus amenities and resources 735, ICT levies (Y12 145), device lease (Y10-12 555), curriculum enrichment (Y12 278) and insurance 10. Application 55; enrolment deposit 500 for Years 7-12, credited to fees."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.holycross.wa.edu.au/wp-content/uploads/2026/12/2027-Fee-Schedule.pdf"
+  ]
+ },
+ {
+  "id": "WA-N15",
+  "basic_id": "WA-A49141",
+  "checked": "2026-12-22",
+  "name": "Peter Carnley Anglican Community School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://media.digistormhosting.com.au/pcacs-au-wa-201-website-2024/content/261217_Fees-and-Charges-2027_FINAL.pdf",
+   "y7": 6570,
+   "y10": 7270,
+   "y12": 7270,
+   "levies": 770,
+   "app": 65,
+   "enrol": 900,
+   "boarding": null,
+   "note": "2027 tuition Y7 6,570, Y8-9 6,800, Y10-12 7,270, plus resource levy 770. Building levy 410 per family; P&F 35 per family. Application 65; enrolment fee 900 first child (450 for new families entering Years 10-12)."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://media.digistormhosting.com.au/pcacs-au-wa-201-website-2024/content/261217_Fees-and-Charges-2027_FINAL.pdf"
+  ]
+ },
+ {
+  "id": "WA-N16",
+  "basic_id": "WA-A49139",
+  "checked": "2026-12-22",
+  "name": "Swan Valley Anglican Community School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://media.digistormhosting.com.au/svacs-au-wa-629-website-2023/documents/Business-Office/Schedule-of-Fees-and-Charges-2027.pdf",
+   "y7": 8000,
+   "y10": 8300,
+   "y12": 8300,
+   "levies": 1190,
+   "app": 85,
+   "enrol": 800,
+   "boarding": null,
+   "note": "2027 tuition Y7-9 8,000, Y10-12 8,300. Resource and technology charges bring totals to 9,790 (Y7-9) and 9,490 (Y10-12). Building levy 600 per family; outdoor education Y10-12 880. Application 85; enrolment fee 800 first child."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://media.digistormhosting.com.au/svacs-au-wa-629-website-2023/documents/Business-Office/Schedule-of-Fees-and-Charges-2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N17",
+  "basic_id": "WA-A48924",
+  "checked": "2026-12-22",
+  "name": "Iona Presentation College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://media.digistormhosting.com.au/ipc-au-wa-1100-website-2023/content/College-Fees-and-Charges-Schedule-2027_website.pdf",
+   "y7": 13556,
+   "y10": 13556,
+   "y12": 13556,
+   "levies": 4936,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 13,556. With compulsory levies (including 2,655 per student building and grounds levy) totals are 18,387 (Y7-10) and 18,492 (Y12). Voluntary parent council levy 120 per family."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://media.digistormhosting.com.au/ipc-au-wa-1100-website-2023/content/College-Fees-and-Charges-Schedule-2027_website.pdf"
+  ]
+ },
+ {
+  "id": "WA-N18",
+  "basic_id": "WA-A49021",
+  "checked": "2026-12-22",
+  "name": "Guildford Grammar School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": true,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.ggs.wa.edu.au/wp-content/uploads/2026/09/2027-Fees-and-Charges.pdf",
+   "y7": 31324,
+   "y10": 31324,
+   "y12": 31324,
+   "levies": 1615,
+   "app": 150,
+   "enrol": null,
+   "boarding": 30581,
+   "note": "2027 tuition Y7-12 31,324 plus resource levy (Y7 2,310, Y10 1,030, Y12 1,615). Boarding (Y7-12) 30,581. Application 150. Society levy 65 per family."
+  },
+  "intl_accepts": "yes",
+  "intl_note": "Publishes fees and charges for international students.",
+  "sources": [
+   "https://www.ggs.wa.edu.au/wp-content/uploads/2026/09/2027-Fees-and-Charges.pdf",
+   "https://www.ggs.wa.edu.au/wp-content/uploads/2025/11/2026-International-Students-Fees-and-Charges.pdf"
+  ],
+  "intl": {
+   "year": 2026,
+   "src": "https://www.ggs.wa.edu.au/wp-content/uploads/2025/11/2026-International-Students-Fees-and-Charges.pdf",
+   "y7_9": 42255,
+   "y10_12": 42255,
+   "app": 150,
+   "boarding": 28580,
+   "note": "2026 international day tuition Y7-12 42,255 plus resource levy (Y7 1,980, Y12 1,414); boarding 28,580."
+  }
+ },
+ {
+  "id": "WA-N19",
+  "basic_id": "WA-A49011",
+  "checked": "2026-12-22",
+  "name": "Emmanuel Catholic College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.emmanuel.wa.edu.au/wp-content/uploads/2026/12/2027-School-Fee-Information.pdf",
+   "y7": 5459,
+   "y10": 5459,
+   "y12": 6303,
+   "levies": 2204,
+   "app": 50,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-10 5,459, Y11-12 6,303. With amenities, resource, building and P&F levies totals are 6,340 (Y7) to 8,507 (Y12). Application 50; enrolment deposit 750 credited to tuition."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.emmanuel.wa.edu.au/wp-content/uploads/2026/12/2027-School-Fee-Information.pdf"
+  ]
+ },
+ {
+  "id": "WA-N20",
+  "basic_id": "WA-A48995",
+  "checked": "2026-12-22",
+  "name": "Seton Catholic College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://static1.squarespace.com/static/59ef0cf0017db2e4f3703d29/t/6b1a0b5e48f77b4688a610a3/1796868958223/Schedule+of+Fees+and+Charges+2027.pdf",
+   "y7": 6330,
+   "y10": 6330,
+   "y12": 6330,
+   "levies": 445,
+   "app": 50,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 6,330 plus curriculum resource fee 290 and amenities levy (Y7 25, Y12 155). Building fund levy 620 per family; voluntary P&F 115. Year-group activities charged separately. Application 50; 750 enrolment deposit deducted from first account."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://static1.squarespace.com/static/59ef0cf0017db2e4f3703d29/t/6b1a0b5e48f77b4688a610a3/1796868958223/Schedule+of+Fees+and+Charges+2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N21",
+  "basic_id": "WA-A49140",
+  "checked": "2026-12-22",
+  "name": "Court Grammar School",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.cgs.wa.edu.au/wp-content/uploads/2026/12/2027-Fees-Charges.pdf",
+   "y7": 8890,
+   "y10": 8890,
+   "y12": 8990,
+   "levies": 400,
+   "app": 75,
+   "enrol": 650,
+   "boarding": null,
+   "note": "2027 tuition Y7-10 8,890, Y11-12 8,990. Flat annual charge 400 for Years 7-11. Building levy 750 per family. Application 75; admission fee 650 first child (275 each subsequent)."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.cgs.wa.edu.au/wp-content/uploads/2026/12/2027-Fees-Charges.pdf"
+  ]
+ },
+ {
+  "id": "WA-N22",
+  "basic_id": "WA-A49080",
+  "checked": "2026-12-22",
+  "name": "The King's College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://static1.squarespace.com/static/67583fb9f573b04c15e268fb/t/6ad8665975df8811f442e142/1792566873064/TKC+2027+Fee+Information+Schedule.pdf",
+   "y7": 5595,
+   "y10": 7000,
+   "y12": 7000,
+   "levies": 1035,
+   "app": 60,
+   "enrol": 500,
+   "boarding": null,
+   "note": "2027 tuition Y7-9 5,595, Y10-12 7,000; with levies totals 6,555 (Y7), 8,330 (Y10), 8,035 (Y12). Application 60; enrolment fee 500 first student (300 second)."
+  },
+  "intl_accepts": "yes",
+  "intl_note": "Publishes a 2027 international fee schedule.",
+  "sources": [
+   "https://static1.squarespace.com/static/67583fb9f573b04c15e268fb/t/6ad8665975df8811f442e142/1792566873064/TKC+2027+Fee+Information+Schedule.pdf"
+  ]
+ },
+ {
+  "id": "WA-N23",
+  "basic_id": "WA-A48936",
+  "checked": "2026-12-22",
+  "name": "Mercedes College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.mercedes.wa.edu.au/wp-content/uploads/2026/12/Mercedes-Tuition-Fees-2027.pdf",
+   "y7": 13460,
+   "y10": 13460,
+   "y12": 13460,
+   "levies": 735,
+   "app": 110,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 13,460 plus device levy (560-700) and year level fee (135-221). Building levy 1,200 and technology levy 540 per family; parent engagement 50. Registration 110; enrolment acceptance fee 1,000 credited to first account."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.mercedes.wa.edu.au/wp-content/uploads/2026/12/Mercedes-Tuition-Fees-2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N24",
+  "basic_id": "WA-A51511",
+  "checked": "2026-12-22",
+  "name": "Salvado Catholic College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://static1.squarespace.com/static/6274bfaec3dfc538f0378ec2/t/6b17a7e8e52bd2318a5c89f7/1796712424337/SALVADO+CATHOLIC+COLLEGE+FEES+2027.pdf",
+   "y7": 3400,
+   "y10": 3400,
+   "y12": 3400,
+   "levies": 1055,
+   "app": 35,
+   "enrol": null,
+   "boarding": null,
+   "note": "2027 secondary tuition 3,400 plus building levy 335 and ICT levy (510-720). Application 35."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://static1.squarespace.com/static/6274bfaec3dfc538f0378ec2/t/6b17a7e8e52bd2318a5c89f7/1796712424337/SALVADO+CATHOLIC+COLLEGE+FEES+2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N25",
+  "basic_id": "WA-A49111",
+  "checked": "2026-12-22",
+  "name": "Tranby College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://www.tranby.wa.edu.au/wp-content/uploads/2026/11/2027-Schedule-of-Fees-Charges-FINAL-1.pdf",
+   "y7": 9479,
+   "y10": 9479,
+   "y12": 9479,
+   "levies": 2212,
+   "app": 110,
+   "enrol": 750,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 9,479; with resource and other levies totals 11,546 (Y7), 11,111 (Y10), 11,691 (Y12). Application 110; enrolment fee 750 (capped at 1,250 per family)."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.tranby.wa.edu.au/wp-content/uploads/2026/11/2027-Schedule-of-Fees-Charges-FINAL-1.pdf"
+  ]
+ },
+ {
+  "id": "WA-N26",
+  "basic_id": "WA-A48981",
+  "checked": "2026-12-22",
+  "name": "Lumen Christi College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2027,
+   "src": "https://lumen-wa.s3.ap-southeast-2.amazonaws.com/lumen/Fees-Charges-2027.pdf",
+   "y7": 4597,
+   "y10": 4597,
+   "y12": 4597,
+   "levies": 321,
+   "app": 55,
+   "enrol": 300,
+   "boarding": null,
+   "note": "2027 tuition Y7-12 4,597 plus ICT levy 321 and digital resource levy (Y7-10 104). Building levy 642 and parent voice levy 96 per family. Application 55; acceptance fee 300."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://lumen-wa.s3.ap-southeast-2.amazonaws.com/lumen/Fees-Charges-2027.pdf"
+  ]
+ },
+ {
+  "id": "WA-N27",
+  "basic_id": "WA-A48967",
+  "checked": "2026-12-22",
+  "name": "John XXIII College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2026,
+   "src": "https://www.johnxxiii.edu.au/media/documents/John_XXIII_College_Fees_and_Charges_2026.pdf",
+   "y7": 15914,
+   "y10": 17390,
+   "y12": 17390,
+   "levies": null,
+   "app": null,
+   "enrol": null,
+   "boarding": null,
+   "note": "2026 tuition Y7-9 15,914, Y10-12 17,390. Capital works levy per family and year-group charges extra."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.johnxxiii.edu.au/media/documents/John_XXIII_College_Fees_and_Charges_2026.pdf"
+  ]
+ },
+ {
+  "id": "WA-N28",
+  "basic_id": "WA-A48937",
+  "checked": "2026-12-22",
+  "name": "Trinity College",
+  "entry_type": "application_interview",
+  "senior_certificate": "WACE",
+  "boarding": false,
+  "dom": {
+   "year": 2026,
+   "src": "https://www.trinity.wa.edu.au/enrolments/enrolment-information/fees-charges",
+   "y7": 20540,
+   "y10": 20540,
+   "y12": 20540,
+   "levies": 2176,
+   "app": 150,
+   "enrol": 3000,
+   "boarding": null,
+   "note": "2026 tuition Y7-12 20,540 plus resource fee 1,620 and technology levy 556; laptop levy Y7/Y10 660. Application 150; enrolment fee 3,000 on acceptance."
+  },
+  "intl_accepts": "unknown",
+  "intl_note": null,
+  "sources": [
+   "https://www.trinity.wa.edu.au/enrolments/enrolment-information/fees-charges"
+  ]
+ }
+]

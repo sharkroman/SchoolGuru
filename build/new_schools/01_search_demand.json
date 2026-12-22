@@ -1,0 +1,227 @@
+[
+  {
+    "id": "WA-N01",
+    "basic_id": "WA-A49049",
+    "checked": "2026-12-22",
+    "name": "All Saints' College",
+    "suburb": "Bull Creek",
+    "address": "Ewing Avenue, Bull Creek WA 6149",
+    "founded_year": 1981,
+    "entry_type": "application_interview",
+    "senior_certificate": "WACE",
+    "profile": "All Saints' College is an independent Anglican co-educational day school for Kindergarten to Year 12 in Bull Creek, in Perth's southern suburbs. It has about 1,370 students.",
+    "highlights": [
+      "Independent Anglican co-educational school, Kindergarten to Year 12",
+      "About 1,370 students on one campus in Bull Creek",
+      "Accepts international students (CRICOS-registered)",
+      "Tuition is GST-free; an IT charge is billed with tuition"
+    ],
+    "specialties": [],
+    "main_entry_points": "Kindergarten, Pre-Primary, Year 7; other years by vacancy",
+    "dom": {
+      "year": 2027,
+      "src": "https://media.digistormhosting.com.au/asc-au-wa-649-website-2025/documents/03-DOCS-Enrol/ASC-Fees-Brochure-2027_WEB.pdf",
+      "y7": 28810,
+      "y10": 32440,
+      "y12": 32440,
+      "levies": 960,
+      "app": 150,
+      "enrol": 6800,
+      "note": "2027 tuition Y7 28,810, Y8 29,302, Y9-12 32,440, plus IT charge (Y7 840, Y8 860, Y9 960, Y10 840, Y11 860, Y12 960). Application 150; confirmation of place 6,800 first child (3,400 second, none for third+; entry at Y10 3,400, Y11 1,700, Y12 none). 1.5% discount on tuition if paid in full by 15 Feb 2027."
+    },
+    "intl_accepts": "yes",
+    "intl_note": "CRICOS-registered; publishes a 2027 fee brochure for overseas students.",
+    "intl": {
+      "year": 2027,
+      "src": "https://media.digistormhosting.com.au/asc-au-wa-649-website-2025/documents/03-DOCS-Enrol/ASC-Fees-Brochure_INTERNATIONAL-2027_WEB.pdf",
+      "y7_9": 48019,
+      "y10_12": 54069,
+      "app": 300,
+      "enrol": 10202,
+      "note": "2027 international tuition Y7 48,019, Y8 48,839, Y9-12 54,069, plus the same IT charge as domestic. Application 300; confirming fee 10,202 on acceptance."
+    },
+    "sources": [
+      "https://www.allsaints.wa.edu.au/enrolments/fees",
+      "https://media.digistormhosting.com.au/asc-au-wa-649-website-2025/documents/03-DOCS-Enrol/ASC-Fees-Brochure-2027_WEB.pdf",
+      "https://media.digistormhosting.com.au/asc-au-wa-649-website-2025/documents/03-DOCS-Enrol/ASC-Fees-Brochure_INTERNATIONAL-2027_WEB.pdf"
+    ]
+  },
+  {
+    "id": "QLD-N01",
+    "basic_id": "QLD-A48002",
+    "checked": "2026-12-22",
+    "name": "All Saints Anglican School",
+    "suburb": "Merrimac",
+    "address": "Highfield Drive, Merrimac QLD 4226",
+    "founded_year": 1987,
+    "entry_type": "application_interview",
+    "senior_certificate": "QCE",
+    "profile": "All Saints Anglican School is an independent Anglican co-educational day school for Pre-Prep to Year 12 at Merrimac on the Gold Coast. It has about 1,830 students and runs an international student program.",
+    "highlights": [
+      "Independent Anglican co-educational school, Pre-Prep to Year 12",
+      "About 1,830 students on the Gold Coast",
+      "Accepts international students; boarding or homestay arranged for overseas students"
+    ],
+    "specialties": [],
+    "main_entry_points": "Pre-Prep, Prep, Year 7; other years by vacancy",
+    "dom": {
+      "year": 2027,
+      "src": "https://www.asas.qld.edu.au/admissions/fees",
+      "y7": 13628,
+      "y10": 14650,
+      "y12": 14650,
+      "levies": 5564,
+      "enrol": 1100,
+      "note": "2027 fees per semester: Years 7-9 tuition 6,814 + resource fees and levies 2,396; Years 10-12 tuition 7,325 + 2,782 (annual Y7 13,628 + 4,792; Y12 14,650 + 5,564). Resource fees cover camps, text hire, maintenance and booklist levies, one-to-one computer program and student accident insurance. Enrolment 1,100 on confirmation (administration 100, past students life membership 220, confirmation 780). P&F levy 25 per semester. Semester 1 due 27 Jan 2027."
+    },
+    "intl_accepts": "yes",
+    "intl_note": "CRICOS-registered (provider 00979G); publishes a 2027 international fee schedule.",
+    "intl": {
+      "year": 2027,
+      "src": "https://media.digistormhosting.com.au/asas-au-qld-83-website-2022/content/2027-Fee-Schedule-International-Students.pdf",
+      "y7_9": 36500,
+      "y10_12": 37450,
+      "app": 250,
+      "enrol": 1000,
+      "oshc": 750,
+      "note": "2027 international tuition 36,500 (Prep to Year 10) and 37,450 (Years 11-12). Plus technology levy 960, capital levy 1,200, books deposit 600, uniform deposit 600. Accommodation (boarding/homestay) 25,440 a year. Application 250; refundable enrolment deposit 1,000; OSHC about 750."
+    },
+    "cricos_provider_code": "00979G",
+    "sources": [
+      "https://www.asas.qld.edu.au/admissions/fees",
+      "https://www.asas.qld.edu.au/international/enrolment-and-fees",
+      "https://media.digistormhosting.com.au/asas-au-qld-83-website-2022/content/2027-Fee-Schedule-International-Students.pdf"
+    ]
+  },
+  {
+    "id": "NSW-N01",
+    "basic_id": "NSW-A43849",
+    "checked": "2026-12-22",
+    "name": "Scots All Saints College",
+    "suburb": "Bathurst",
+    "address": "Bathurst NSW 2795",
+    "founded_year": 2019,
+    "boarding": true,
+    "entry_type": "application_interview",
+    "senior_certificate": "HSC",
+    "profile": "Scots All Saints College is an independent co-educational day and boarding school in Bathurst, NSW, for Kindergarten to Year 12. It was formed in 2019 by the merger of All Saints' College Bathurst (founded 1874) and The Scots School Bathurst. Fees for All Saints' College Bathurst are now those of Scots All Saints College.",
+    "highlights": [
+      "Formed in 2019 from All Saints' College Bathurst and The Scots School",
+      "Day and boarding school, Kindergarten to Year 12",
+      "Boarding 31,164 a year in 2027",
+      "Accepts international students"
+    ],
+    "specialties": [
+      "Boarding"
+    ],
+    "main_entry_points": "Kindergarten, Year 7; boarding from Year 7",
+    "dom": {
+      "year": 2027,
+      "src": "https://cdn.scotsallsaints.nsw.edu.au/wp-content/uploads/2026/12/2027-Schedule-of-Fees-Senior-School-1412.pdf",
+      "y7": 16644,
+      "y10": 21260,
+      "y12": 23820,
+      "levies": 3156,
+      "enrol": 850,
+      "boarding": 31164,
+      "note": "2027 Senior School tuition per year: Y7 16,644, Y8 17,984, Y9-10 21,260, Y11-12 23,820 (paid per term; Year 12 in three instalments). Services 3,156 a year. Boarding 31,164 a year in addition to tuition. Enrolment fee 850. Compulsory 40 family contribution; 50 discount if paid before first day of term. Textbooks and stationery not included."
+    },
+    "intl_accepts": "yes",
+    "intl_note": "Accepts international students; publishes a 2027 international fee schedule.",
+    "intl": {
+      "year": 2027,
+      "src": "https://cdn.scotsallsaints.nsw.edu.au/wp-content/uploads/2026/12/2027-International-Student-Schedule-of-Fees.pdf",
+      "y7_9": 30020,
+      "y10_12": 35040,
+      "app": 3000,
+      "enrol": 10000,
+      "boarding": 31164,
+      "note": "2027 international tuition Y7-8 30,020, Y9-10 32,244, Y11-12 35,040, plus activity fee 4,224; boarding 31,164 (total with tuition Y7-8 65,408, Y11-12 70,428). 3,000 non-refundable on return of offer; 10,000 non-refundable on acceptance, credited to fees. Uniform about 1,000; camps about 1,000 each (Y7, Y9)."
+    },
+    "sources": [
+      "https://scotsallsaints.nsw.edu.au/enrol/fees/",
+      "https://cdn.scotsallsaints.nsw.edu.au/wp-content/uploads/2026/12/2027-Schedule-of-Fees-Senior-School-1412.pdf",
+      "https://cdn.scotsallsaints.nsw.edu.au/wp-content/uploads/2026/12/2027-International-Student-Schedule-of-Fees.pdf"
+    ]
+  },
+  {
+    "id": "ACT-N01",
+    "checked": "2026-12-22",
+    "name": "Stromlo Forest Anglican College",
+    "state": "ACT",
+    "sector": "independent",
+    "gender": "coed",
+    "gender_detail": "coed",
+    "suburb": "Wright",
+    "postcode": "2611",
+    "address": "Admiral Place, Wright ACT 2611",
+    "nearest_capital": "Canberra",
+    "year_levels": "EY-8",
+    "founded_year": 2026,
+    "entry_type": "application_interview",
+    "website": "https://www.stromlo.act.edu.au/",
+    "profile": "Stromlo Forest Anglican College is a new independent Anglican co-educational school in Wright, in Canberra's Molonglo Valley. It opened in 2026 and grows to Year 8 in 2027, Year 10 in 2028 and Year 12 in 2029, with an early education centre on site.",
+    "highlights": [
+      "New Anglican school in the Molonglo Valley, opened 2026",
+      "Classes to Year 8 in 2027; Year 12 from 2029",
+      "Secondary tuition kept under 20,000 a year in 2027"
+    ],
+    "specialties": [],
+    "main_entry_points": "Early years to Year 8 in 2027",
+    "dom": {
+      "year": 2027,
+      "src": "https://www.stromlo.act.edu.au/media/documents/2027_Schedule_of_Fees_Stromlo_Forest_Anglican_College_with_Chairs_Letter.pdf",
+      "y7": 19990,
+      "levies": 1150,
+      "app": 220,
+      "enrol": 1650,
+      "note": "2027 tuition: Kindergarten-Year 2 15,570; Years 3-4 16,480; Years 5-6 17,460; Years 7-8 19,990 (Years 9-12 to be confirmed). Annual fixed levy Years 7-8 1,150. Application 220; enrolment 1,650 (both non-refundable). Tuition rose a little over 4% on 2026."
+    },
+    "intl_accepts": "unknown",
+    "intl_note": "No international student information published yet.",
+    "sources": [
+      "https://www.stromlo.act.edu.au/enrolments/",
+      "https://www.stromlo.act.edu.au/media/documents/2027_Schedule_of_Fees_Stromlo_Forest_Anglican_College_with_Chairs_Letter.pdf"
+    ]
+  },
+  {
+    "id": "SA-N01",
+    "basic_id": "SA-A49800",
+    "checked": "2026-12-22",
+    "name": "Immanuel College",
+    "suburb": "Novar Gardens",
+    "address": "32 Morphett Road, Novar Gardens SA 5040",
+    "founded_year": 1895,
+    "boarding": true,
+    "entry_type": "application_interview",
+    "senior_certificate": "SACE",
+    "profile": "Immanuel College is a Lutheran co-educational day and boarding school for Years 7 to 12 at Novar Gardens in Adelaide's south-west, founded in 1895. Its tuition fee is inclusive: laptops, textbook hire, excursions and most co-curricular activities are covered, with no extra levies.",
+    "highlights": [
+      "Lutheran co-educational day and boarding school, Years 7-12",
+      "Founded 1895",
+      "Inclusive tuition: no additional levies or surcharges",
+      "Accepts international students (CRICOS 00362G)"
+    ],
+    "specialties": [
+      "Boarding"
+    ],
+    "main_entry_points": "Year 7; other years by vacancy",
+    "fee_note": "Immanuel College publishes its domestic fee schedule in its prospectus (request form) rather than on its website. International fees are below.",
+    "intl_accepts": "yes",
+    "intl_note": "CRICOS-registered (provider 00362G); publishes annual international fees.",
+    "intl": {
+      "year": 2026,
+      "src": "https://immanuel.sa.edu.au/wp-content/uploads/2025/11/Immanuel_International-Fees_2026.pdf",
+      "y7_9": 36584,
+      "y10_12": 36584,
+      "app": 500,
+      "boarding": 25236,
+      "note": "2026 international tuition 36,584 for Years 7-12 (includes IT levy, textbook hire and compulsory activities). Boarding 25,236 a year (6,309 per term). Homestay 415 a week plus 390 matching fee. Application 500. SACE assessment fees extra (Stage 1 479, Stage 2 1,054)."
+    },
+    "cricos_provider_code": "00362G",
+    "sources": [
+      "https://immanuel.sa.edu.au/college-fees/",
+      "https://immanuel.sa.edu.au/wp-content/uploads/2025/11/Immanuel_International-Fees_2026.pdf"
+    ]
+  }
+]
