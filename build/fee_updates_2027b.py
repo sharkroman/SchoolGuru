@@ -123,6 +123,27 @@ U = {
     ),
 }
 
+_HAIL = dict(fee_year=2027, src='https://media.digistormhosting.com.au/h-au-vic-321-website/documents/2027-Notices/Fee-Schedules/01.-Haileybury-Schedule-of-Tuition-Fees-Charges-2027.pdf?v=1789599260',
+             y7=43530, y10=43980, y12=43980, app=300, enrol=2800,
+             note='2027 tuition: Years 7-8 $43,530, Years 9-12 $43,980 (same at all physical campuses). Application $300; enrolment fee $2,800 (incl. $1,500 entrance fee and $1,000 tuition prepayment).')
+U.update({
+    'VIC-P03': dict(_HAIL), 'VIC-P10': dict(_HAIL),
+    'VIC-P04': dict(  # Ruyton Girls' School
+        fee_year=2027, src='https://media.digistormhosting.com.au/rgs-au-vic-1073-website-2023/documents/Fees/Ruyton-2027-Fees-and-Charges-Schedule.pdf?v=1792387047',
+        y7=41744, y10=45330, y12=46791,
+        note='2027 tuition: Y7 $41,744, Y8-9 $44,179, Y10 $45,330, Y11-12 $46,791. Discount for annual payment in full.'),
+    'WA-P09': dict(  # Perth College
+        fee_year=2027, src='https://perthcollege.wa.edu.au/wp-content/uploads/2026/12/Schedule-of-Fees-2027-1.pdf',
+        y7=33107, y10=34171, y12=34171, levies=2031, boarding=32369,
+        note='2027: tuition Years 7-9 $33,107, Years 10-12 $34,171; plus annual charges $871 and $1,160. Boarding Years 7-12 $32,369. Textbooks extra (Y7-9 $550, Y10-12 $800).',
+        intl=dict(year=2027, src='https://perthcollege.wa.edu.au/wp-content/uploads/2026/12/InternationalScheduleOfFees2027-1.pdf', y7_9=47120, y10_12=48941,
+                  note='2027 international tuition: Years 7-8 $47,120, Years 9-12 $48,941, plus the same annual charges. International boarding $39,682.')),
+    'ACT-P09': dict(  # Marist College Canberra
+        fee_year=2027, src='https://media.digistormhosting.com.au/mcc-au-act-102-website-2025/documents/2027-School-Fee-Schedule-Final.pdf?v=1795135831',
+        y7=15378, y10=15378, y12=17728, levies=2225,
+        note='2027: tuition Years 7-10 $15,378, Years 11-12 $17,728; plus levies (Y7 $2,298, Y10 $3,800, Y12 $2,225). Totals Y7 $17,676, Y12 $19,953.'),
+})
+
 
 def main():
     h = open(INDEX, encoding='utf-8').read()
