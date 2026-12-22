@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = os.path.join(ROOT, 'public')
 SITE = 'https://schoolguru.com.au'
 TODAY = datetime.date.today().isoformat()
+FEE_YEAR = 2027  # the fee year people are searching for
 
 STATE_NAME = {'NSW': 'New South Wales', 'VIC': 'Victoria', 'QLD': 'Queensland', 'WA': 'Western Australia',
               'SA': 'South Australia', 'TAS': 'Tasmania', 'ACT': 'Australian Capital Territory', 'NT': 'Northern Territory'}
@@ -51,6 +52,41 @@ def month(m):
         return datetime.date(int(m[:4]), int(m[5:7]), 1).strftime('%B %Y')
     except ValueError:
         return m
+
+
+def nice_date(iso):
+    try:
+        return datetime.date.fromisoformat(iso[:10]).strftime('%-d %B %Y')
+    except (TypeError, ValueError):
+        return iso or ''
+
+
+def checked(s):
+    return s.get('fees_checked_on') or CHECKED
+
+
+def old_fees(s):
+    fy = s.get('fee_year')
+    return bool(fy) and fy < FEE_YEAR and s['sector'] != 'government'
+
+
+def ref_note(s):
+    if not old_fees(s):
+        return ''
+    return (f'<p class="m ref">{FEE_YEAR} fees for {e(s["name"])} were not published when we last checked, '
+            f'so the figures shown are the school&rsquo;s {s["fee_year"]} fees, used as a reference.</p>')
+
+
+def fee_range(s):
+    y7, y12 = s.get('tuition_y7_aud'), s.get('tuition_y12_aud')
+    vals = sorted(v for v in (y7, y12) if v)
+    if not vals:
+        return None
+    return money(vals[0]) if vals[0] == vals[-1] else f"{money(vals[0])}–{money(vals[-1])}"
+
+
+def intl_fee(s):
+    return s.get('intl_fee_display_aud') or s.get('intl_fee_y10_12_aud') or s.get('international_senior_aud')
 
 
 def load():
@@ -124,7 +160,13 @@ def fee_sentence(s):
     if s['sector'] == 'government':
         extra = money(s.get('extra_annual_aud'))
         t = f"As a government school, {s['name']} charges no tuition fees to Australian citizens and permanent residents"
-        return t + (f"; expect around {extra} a year in voluntary contributions and materials charges (estimate)." if extra else '.')
+        t += f"; expect around {extra} a year in voluntary contributions and materials charges (estimate)." if extra else '.'
+        acc, fee = s.get('intl_accepts_y10_12'), money(intl_fee(s))
+        if acc == 'yes' and fee:
+            t += f" International students pay about {fee} a year in tuition ({s.get('intl_fee_year') or FEE_YEAR})."
+        elif acc == 'no':
+            t += " It does not enrol international student-visa holders."
+        return t
     if y7 or y12:
         lo, hi = sorted(x for x in (y7, y12) if x) if (y7 and y12) else ([y7 or y12] * 2)
         rng = money(lo) if lo == hi else f"{money(lo)} to {money(hi)}"
@@ -200,11 +242,12 @@ def school_page(s, slug, siblings):
         ('Tuition, Year 7', money(s.get('tuition_y7_aud')) if s['sector'] != 'government' else 'No tuition (citizens/PR)'),
         ('Tuition, Year 10', money(cd.get('tuition_y10'))),
         ('Tuition, Year 12', money(s.get('tuition_y12_aud')) if s['sector'] != 'government' else None),
-        ('Other annual charges (est.)', money(s.get('extra_annual_aud'))),
+        ('Voluntary contributions & materials (est.)' if s['sector'] == 'government' else 'Other annual charges (est.)', money(s.get('extra_annual_aud'))),
+        ('Compulsory levies (annual)', money(cd.get('levies_annual'))),
         ('Application fee', money(cd.get('application_fee'))),
         ('Enrolment / acceptance fee', money(cd.get('enrolment_or_acceptance_fee'))),
         ('Boarding (annual)', money(cd.get('boarding_annual') or s.get('domestic_boarding_aud'))),
-        ('Fee year', s.get('fee_year')),
+        ('Fee schedule year', s.get('fee_year')),
         ('Fee source', f'<a href="{e(s["fee_source_url"])}" rel="nofollow noopener">school / official source</a>' if s.get('fee_source_url') else None),
     ])
     intl_rows = rows([
@@ -256,7 +299,7 @@ def school_page(s, slug, siblings):
     body = f'''<h1>{e(name)}</h1>
 {lede}
 {ad('school-top')}
-<h2>Fees and costs</h2>{fees}
+<h2>Fees and costs ({FEE_YEAR})</h2>{fees}\n{ref_note(s)}<p class="m">Fees checked {e(nice_date(checked(s)))}.</p>
 <h2>International students</h2><p>{e(intl)}</p>{intl_rows}
 <h2>School profile</h2>
 {('<p>' + e(s['profile']) + '</p>') if s.get('profile') else ''}
@@ -270,7 +313,7 @@ def school_page(s, slug, siblings):
 <h2>Other {e(STATE_NAME[s["state"]])} schools</h2><ul class="list">{sib}</ul>
 <p><a href="/states/{s["state"].lower()}/">All {e(s["state"])} schools on SchoolGuru →</a></p>
 <h2>Sources</h2><ul class="src">{srcs}</ul>
-<p class="m">Data checked {e(CHECKED)}. Spotted an error? Email <a href="mailto:hello@schoolguru.com.au">hello@schoolguru.com.au</a>.</p>'''
+<p class="m">Fees checked {e(nice_date(checked(s)))}. Spotted an error? Email <a href="mailto:hello@schoolguru.com.au">hello@schoolguru.com.au</a>.</p>'''
 
     school_ld = {'@context': 'https://schema.org', '@type': ['School', 'EducationalOrganization'], 'name': name,
                  'url': SITE + f'/schools/{slug}/',
@@ -286,12 +329,58 @@ def school_page(s, slug, siblings):
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}
 
-    fee_t = fee_short(s)
-    title = f"{name}: Fees {s.get('fee_year') or ''}, International Students & House Prices".replace('  ', ' ')
-    desc = f"{name} ({s['suburb']}, {s['state']}): {fee_t}. International student fees and entry, admissions, and median house prices nearby."
+    title, desc = title_desc(s)
     return page(f'/schools/{slug}/', title, desc[:300], body,
                 [('Home', '/'), ('Schools', '/schools/'), (STATE_NAME[s['state']], f"/states/{s['state'].lower()}/"), (name, f'/schools/{slug}/')],
-                [school_ld, faq_ld])
+                [school_ld, faq_ld, {'@context': 'https://schema.org', '@type': 'WebPage', 'url': SITE + f'/schools/{slug}/', 'name': title, 'dateModified': checked(s)}])
+
+
+def title_desc(s):
+    name, Y = s['name'], FEE_YEAR
+    acc, ifee = s.get('intl_accepts_y10_12'), money(intl_fee(s))
+    entry = {'selective_test': 'selective entry test', 'catchment': 'local catchment', 'application_interview': 'application and interview',
+             'mixed': 'catchment plus other pathways', 'open': 'open enrolment'}.get(s.get('entry_type'), '')
+    hm = money(s.get('house_median_aud'))
+    if s['sector'] == 'government':
+        extra = money(s.get('extra_annual_aud'))
+        tail = f"No Tuition, ~{extra}/yr Costs" if extra else "No Tuition for Locals"
+        if acc == 'yes' and ifee and (s.get('intl_fee_year') or 0) >= Y:
+            tail = f"Free for Locals, Intl {ifee}"
+        title = f"{name} Fees {Y}: {tail}"
+        if len(title) > 62:
+            title = f"{name} Fees {Y}: No Tuition"
+        desc = f"{name} ({s['suburb']}, {s['state']}) charges no tuition for local students" + \
+               (f"; about {extra} a year in voluntary contributions." if extra else '.') + \
+               (f" International students: {ifee} a year ({s.get('intl_fee_year') or Y})." if acc == 'yes' and ifee else ' Not open to international students.' if acc == 'no' else '')
+        for extra_bit in ((f" Entry: {entry}." if entry else ''), (f" Median house nearby {hm}." if hm else '')):
+            if len(desc + extra_bit) <= 160:
+                desc += extra_bit
+        return title, desc
+    rng = fee_range(s)
+    cd = s.get('cost_domestic') or {}
+    if rng and not old_fees(s):
+        title = f"{name} Fees {Y}: {rng} a Year"
+        if len(title) > 62:
+            title = f"{name} Fees {Y}: {rng}"
+    else:
+        title = f"{name} Fees {Y}: Tuition, Entry & Costs"
+        if len(title) > 62:
+            title = f"{name} Fees {Y}: Tuition & Costs"
+        if len(title) > 62:
+            title = f"{name} Fees {Y}"
+    if rng:
+        yr = f" (based on {s['fee_year']} fees)" if old_fees(s) else ''
+        desc = f"{name} {Y} fees: tuition {rng} a year{yr}."
+    else:
+        desc = f"{name} fees {Y}: tuition not yet confirmed."
+    one = (cd.get('application_fee') or 0) + (cd.get('enrolment_or_acceptance_fee') or 0)
+    bits = [f" One-off fees {money(one)}." if one else '',
+            f" International: {ifee} a year." if acc == 'yes' and ifee else ' No international students.' if acc == 'no' else '',
+            f" Entry: {entry}." if entry else '', f" Median house nearby {hm}." if hm else '']
+    for b in bits:
+        if b and len(desc + b) <= 160:
+            desc += b
+    return title, desc
 
 
 def fee_short(s):
@@ -309,6 +398,8 @@ def table(schools, slugs, cols=('fee', 'intl', 'house')):
     for s in schools:
         t = ' '.join(x for x in (SECTOR.get(s['sector']), GENDER.get(s['gender'])) if x)
         fee = 'No tuition' if s['sector'] == 'government' else (money(s.get('tuition_y12_aud') or s.get('tuition_y7_aud')) or '—')
+        if old_fees(s) and fee != '—':
+            fee += f' <small class="m">({s["fee_year"]})</small>'
         intl = money(s.get('intl_fee_display_aud') or s.get('intl_fee_y10_12_aud')) or ('—' if s.get('intl_accepts_y10_12') != 'no' else 'Not accepted')
         body += f'<tr><td><a href="/schools/{slugs[s["id"]]}/">{e(s["name"])}</a></td><td>{e(s["suburb"])}, {e(s["state"])}</td><td>{e(t)}</td>' + \
                 (f'<td>{fee}</td>' if 'fee' in cols else '') + (f'<td>{intl}</td>' if 'intl' in cols else '') + \
@@ -380,7 +471,8 @@ def main():
         if len(L) < 3:
             return
         body = f'<h1>{e(h1)}</h1><p class="lede">{e(intro)}</p>{ad("list-top")}' + table(L, slugs, cols) + \
-               f'<p class="m">Fees are annual tuition for the year shown on each school page, from the school or official sources where available. Check with each school before enrolling. Data checked {e(CHECKED)}.</p>'
+               f'<p class="m">Fees marked with an earlier year are that year\'s fees, used as a reference until the school publishes {FEE_YEAR} fees. ' + \
+               f'Fees are annual tuition for the year shown on each school page, from the school or official sources where available. Check with each school before enrolling. Data checked {e(CHECKED)}.</p>'
         write(f'/lists/{slug}/', page(f'/lists/{slug}/', title, intro[:300], body,
                                       [('Home', '/'), ('Guides', '/lists/'), (h1, f'/lists/{slug}/')], [item_list_ld(h1, L, slugs)]))
         urls.append(f'/lists/{slug}/')
