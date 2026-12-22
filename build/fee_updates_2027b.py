@@ -111,6 +111,16 @@ U = {
         y7=45960, y10=48960, y12=48960, levies=475, boarding=38920,
         note='2027: tuition Y7 $45,960, Y10-12 $48,960; consolidated charge Y7 $1,306, Y10 $6,228 (covers camps/outdoor ed), Y12 $475. Boarding $38,320 + $600 consolidated = $38,920.',
     ),
+    'NSW-P08': dict(  # Pymble Ladies' College
+        fee_year=2027, src='https://www.pymblelc.nsw.edu.au/wp-content/uploads/2026/12/2027-College-fee-Structure-–-Final-1.pdf',
+        y7=47350, y10=48230, y12=48525, boarding=38138,
+        note='2027 tuition: Years 7-8 $47,350, Years 9-10 $48,230, Year 11 $48,525, Year 12 $48,525 (billed over three terms). Compulsory IT levy extra (device provided Y7-8 under the new technology model). Boarding $38,138.',
+    ),
+    'WA-P10': dict(  # Penrhos College
+        fee_year=2027, src='https://media.digistormhosting.com.au/pc-au-wa-552-website-2023/documents/2027-Schedule-of-fees-and-charges.pdf?v=1796881971',
+        y7=31803, y10=34065, y12=34065, levies=1050, boarding=34306,
+        note='2027: tuition Years 7-9 $31,803, Years 10-12 $34,065; plus resource fee $200 and notebook levy $850 (totals $32,853 / $35,115). Boarding (Years 7-12) $34,306.',
+    ),
 }
 
 
